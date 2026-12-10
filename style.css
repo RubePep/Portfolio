@@ -1,0 +1,275 @@
+/* Social Icons */
+.social-icons {
+    position: fixed;
+    padding-top: 300px;
+    left: 65px; /* Adjust spacing after the hamburger menu */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.social-icons a {
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    display: block;
+    font-size: 30px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #e27484;
+    transform: scale(1.3);
+}
+
+/* Home Section */
+#home {
+    background: #ae001a;
+    background-size: 300% 300%;
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+@keyframes background {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#home .intro h1 {
+    font-size: 3rem;
+}
+
+#home .intro p {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+img.ruby {
+    width: 30%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* About Section */
+#about {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+#about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+}
+
+.about-content a {
+    color: #ae001a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about-content a:hover {
+    color: #e27484;
+}
+
+#about .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #333;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+#about .btn:hover {
+    background: #e27484;
+    color: white;
+}
+
+/* Skills Section */
+#skills {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+#skills h2 {
+    color: #333;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    width: 250px;
+    margin: 20px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.skill-card h3 {
+    margin-top: 15px;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.skill-card p {
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #333;
+}
+
+.skill-icon {
+    font-size: 3rem;
+    color: #ae001a;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.skill-card:hover .skill-icon {
+    transform: rotate(360deg);
+    color: #333;
+}
+
+/* Contact Section */
+#contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#contact form input, #contact form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact form button {
+    background: #ae001a;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact form button:hover {
+    background: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ae001a;
+    color: white;
+}
+
+/* Additions to Fix Responsiveness */
+body {
+    max-width: 100%;
+    overflow-x: hidden; /* Prevents horizontal scrolling */
+}
+
+img, video {
+    max-width: 100%; /* Ensure videos and images scale with viewport */
+    height: auto;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+#home .image {
+    width: 70%; /* Ensure the image is responsive */
+    margin-top: 20px;
+}
+
+.about-content {
+    font-size: 1rem; /* Adjust font size for smaller screens */
+}
+
+/* Responsive Styles for Mobile */
+@media (max-width: 768px) {
+    body {
+        padding-top: 150px; /* Ensure no overlap with the navigation bar */
+    }
+
+    .social-icons {
+        flex-direction: column;
+        top: 10%;
+        left: 10px;
+    }
+
+    .skill-card, .project-card {
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+
+    .menu-toggle {
+        font-size: 2.5rem; /* Slightly larger on smaller screens */
+    }
+
+    .social-icons a {
+        font-size: 1.5rem; /* Adjust icon size */
+        padding: 8px; /* Adjust padding for smaller space */
+    }
+}
+

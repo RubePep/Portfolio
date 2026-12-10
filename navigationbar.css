@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+/* Navigation Bar Styles */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(51, 51, 51, 0.9);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-container {
+    position: relative;
+    width: 100%;
+}
+
+/* Hamburger Menu Button */
+.menu-toggle {
+    display: none; /* Hidden by default, shown on mobile */
+    position: fixed;
+    top: 15px; /* Adjusted for spacing */
+    left: 15px; /* Adjusted for alignment */
+    background: #444;
+    border: none;
+    font-size: 2rem;
+    color: #ae001a;
+    cursor: pointer;
+    z-index: 2000;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.menu-toggle i {
+    pointer-events: none; /* It prevents clicks on the icon itself */
+}
+
+/* Navigation Links */
+nav ul {
+    list-style: none;
+    display: flex; /* Default horizontal layout */
+    justify-content: flex-end; /* Align items to the right */
+    align-items: center;
+    width: auto;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #444;
+    color: #e27484;
+}
+
+/* Show Hamburger Menu on Mobile */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block; /* Display on smaller screens */
+    }
+
+    .social-icons {
+        left: 20px; /* Adjust for mobile responsiveness */
+        top: auto; /* Centered within the viewport */
+        flex-direction: column; /* Align horizontally on mobile */
+        gap: 10px; /* Smaller spacing between icons */
+    }
+
+    nav ul {
+        display: none; /* Hide navigation links by default */
+    }
+
+    nav ul.active {
+        display: flex; /* Show navigation links when active */
+        flex-direction: column; /* Stack links vertically */
+        position: fixed;
+        top: 60px; /* Adjust below hamburger menu */
+        left: 15px;
+        background-color: #ae001a;
+        border-radius: 5px;
+        padding: 10px;
+        z-index: 1999;
+    }
+}
+
+/* Projects Section */
+#projects {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project-card {
+    width: 300px;
+    height: 200px;
+    perspective: 1000px; /* Enable 3D effect */
+    position: relative;
+    cursor: pointer;
+}
+
+.project-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover .project-inner {
+    transform: rotateY(180deg); /* Rotate on hover */
+}
+
+.project-front, .project-back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.project-front {
+    background-color: #fff;
+    color: #333;
+    text-align: center;
+}
+
+.project-back {
+    background-color: #e27484;
+    transform: rotateY(180deg); /* Start rotated */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-back img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.project-back .click-to-open {
+    color: #333;
+    font-size: 1rem;
+    margin-top: 10px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Project Titles and Descriptions */
+.project-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.project-description {
+    font-size: 0.9rem;
+    color: white;
+    text-align: center;
+}
+
+/* Color Styles for Cards */
+.project-card-1 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-2 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-3 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-4 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-5 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-6 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-7 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+.project-card-8 .project-front {
+    background-color: #ae001a;
+    color: #fff;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .projects-grid {
+        flex-direction: column; /* Stack cards vertically */
+        align-items: center; /* Center align the column */
+        gap: 20px; /* Add uniform spacing between the cards */
+        padding: 10px; /* Add padding to the grid */
+    }
+
+    .project-card {
+        width: 100%; /* Set width relative to screen size */
+        max-width: 350px; /* Set a maximum width for consistency */
+        height: auto; /* Allow cards to adjust their height */
+        margin: 0 auto; /* Center the cards horizontally */
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
